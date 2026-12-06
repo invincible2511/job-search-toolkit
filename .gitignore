@@ -1,0 +1,17 @@
+# Generated PDFs (run scripts/render-pdfs.mjs to recreate)
+resume-template/pdf/
+
+# MkDocs build output
+site/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
