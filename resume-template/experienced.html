@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Rao - Resume</title>
+  <link rel="stylesheet" href="resume.css">
+</head>
+<!--
+  Experienced variant: short summary, then experience. Use it from roughly
+  six or more years of work, or when you have led teams or systems. Two pages
+  is fine; put the strongest, most recent work on page one.
+  Alex Rao and every company and number below are fictional. Replace them
+  with your own, and only claim what you can explain in an interview.
+
+  Several roles at one employer: one employer line, then one entry per title,
+  so promotions are visible.
+-->
+<body>
+<main class="page">
+
+  <header>
+    <h1>Alex Rao</h1>
+    <p class="headline">Senior software engineer | Distributed systems, payments, platform reliability</p>
+    <p class="contact">
+      Bengaluru, India <span class="sep">|</span>
+      +91 90000 00000 <span class="sep">|</span>
+      <a href="mailto:alex.rao@example.com">alex.rao@example.com</a> <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/alex-rao-example">linkedin.com/in/alex-rao-example</a> <span class="sep">|</span>
+      <a href="https://github.com/alex-rao-example">github.com/alex-rao-example</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Backend engineer with 12 years in payments and logistics, the last five leading a team. I design event-driven services in Java and Kafka, set reliability targets that teams can actually meet, and run design reviews and hiring loops.</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Senior Software Engineer (Tech Lead, Payouts)</h3>
+        <span class="dates">Apr 2021 – Present</span>
+      </div>
+      <p class="org">Fernhill Payments, Bengaluru</p>
+      <ul class="bullets">
+        <li>Raised same-day payout success from 97.2% to 99.6% by leading a team of six through a rebuild of the payouts platform on Kafka and PostgreSQL, retiring two legacy batch systems.</li>
+        <li>Cut mean time to detect payment incidents from 25 minutes to 4 over two quarters by defining SLOs and burn-rate alerts for 11 services and removing about 70 noisy alerts.</li>
+        <li>Started the design review process for the payments organisation (about 40 engineers): a one-page template, a reviewer rota and a decision log, now required for cross-team changes.</li>
+        <li>Interviewed more than 70 candidates for SDE-2 and senior roles and co-wrote the system design rubric used across the organisation.</li>
+      </ul>
+    </div>
+
+    <p class="org"><strong>Lantern Logistics, Pune</strong></p>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Senior Software Engineer</h3>
+        <span class="dates">Jan 2019 – Mar 2021</span>
+      </div>
+      <ul class="bullets">
+        <li>Cut average delivery assignment time from about 9 minutes (manual) to under 30 seconds by designing the route-assignment service, which matched about 15,000 deliveries a day to drivers.</li>
+        <li>Moved releases from fortnightly to daily by splitting the order monolith into four services along data-ownership lines, with contract tests between them.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Software Engineer</h3>
+        <span class="dates">Jul 2016 – Dec 2018</span>
+      </div>
+      <ul class="bullets">
+        <li>Built the first version of the shipment-tracking API used by three enterprise customers, including rate limiting and per-customer API keys.</li>
+        <li>Reduced on-call pages by about half by adding retries with backoff and circuit breakers around two unreliable carrier integrations.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Associate Software Engineer</h3>
+        <span class="dates">Jul 2014 – Jun 2016</span>
+      </div>
+      <p class="org">Meridian Infotech, Chennai</p>
+      <ul class="bullets">
+        <li>Shortened release testing for a retail banking client from five days to two by automating 300 regression cases with Selenium and TestNG.</li>
+        <li>Maintained Java EE modules for account statements and standing instructions, handling client change requests end to end.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <p><strong>Languages:</strong> Java, Kotlin, Go, SQL</p>
+    <p><strong>Systems:</strong> Apache Kafka, PostgreSQL, Redis, gRPC, REST API design, event-driven architecture</p>
+    <p><strong>Reliability:</strong> SLOs and error budgets, Prometheus, Grafana, OpenTelemetry, incident management</p>
+    <p><strong>Cloud and delivery:</strong> AWS, Kubernetes, Terraform, Docker, GitHub Actions</p>
+    <p><strong>Leadership:</strong> Technical design reviews, hiring and interviewing, mentoring</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>B.Tech in Information Technology</h3>
+        <span class="dates">2010 – 2014</span>
+      </div>
+      <p class="org">Western Ghats Institute of Technology, Pune</p>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

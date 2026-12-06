@@ -1,0 +1,157 @@
+/*
+  ATS-friendly resume stylesheet.
+  Single column, real text only, no tables or images, standard fonts.
+  Tuned for A4 print; also readable on screen.
+*/
+
+:root {
+  --text: #1a1a1a;
+  --muted: #4a4a4a;
+  --rule: #b8b8b8;
+  --link: #1a1a1a;
+  --font: "Calibri", "Carlito", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --base: 10.5pt;
+}
+
+@page {
+  size: A4;
+  margin: 14mm 16mm 14mm 16mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--base);
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: #fff;
+  font-family: var(--font);
+  line-height: 1.35;
+  /* Ligatures turn "fi" and "fl" into single glyphs that some parsers
+     extract as odd characters, so keep letters separate. */
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "clig" 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* On screen, show the page as a sheet of A4 paper. */
+@media screen {
+  body {
+    background: #ececec;
+    padding: 24px 12px;
+  }
+  .page {
+    max-width: 210mm;
+    margin: 0 auto;
+    padding: 14mm 16mm;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Name: typed in normal case in the HTML so parsers read "Alex Rao",
+   displayed as small caps. */
+h1 {
+  margin: 0;
+  font-size: 2.1rem;
+  font-weight: 700;
+  font-variant: small-caps;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+.headline {
+  margin: 2px 0 4px;
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+/* Contact details on one line, separated by plain characters (no icons). */
+.contact {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.sep {
+  color: var(--muted);
+}
+
+/* Keep each address whole; a wrapped URL extracts with a stray hyphen. */
+.contact a,
+.org a {
+  white-space: nowrap;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+h2 {
+  margin: 12px 0 5px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.15rem;
+  font-weight: 700;
+  break-after: avoid;
+}
+
+p {
+  margin: 0 0 4px;
+}
+
+.entry {
+  margin: 0 0 8px;
+  break-inside: avoid;
+}
+
+/* Role and dates on one line. Flexbox keeps the text in reading order,
+   unlike a layout table. */
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.entry-head h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.dates {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.org {
+  margin: 0 0 2px;
+  color: var(--muted);
+}
+
+ul.bullets {
+  margin: 2px 0 0;
+  padding-left: 16px;
+}
+
+ul.bullets li {
+  margin: 0 0 2px;
+  padding-left: 2px;
+}
+
+/* Skills: a bold label, then a plain comma-separated list. */
+.skills p {
+  margin: 0 0 2px;
+}

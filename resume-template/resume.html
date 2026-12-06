@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Rao - Resume</title>
+  <link rel="stylesheet" href="resume.css">
+</head>
+<!--
+  Standard variant: experience first. Use it once you have a year or more of
+  full-time work. Alex Rao and every company, project and number below are
+  fictional. Replace them with your own, and only claim what you can explain
+  in an interview.
+
+  Rules this file follows (keep them when you edit):
+  - One column, real text, no tables for layout, no images or icon fonts.
+  - Standard section headings: Experience, Projects, Skills, Education.
+  - Name typed in normal case; CSS shows it in small caps.
+  - Links show the address as text, so it survives if the hyperlink is lost.
+-->
+<body>
+<main class="page">
+
+  <header>
+    <h1>Alex Rao</h1>
+    <p class="headline">Backend engineer | Java, Spring Boot, PostgreSQL, Kafka</p>
+    <p class="contact">
+      Bengaluru, India <span class="sep">|</span>
+      +91 90000 00000 <span class="sep">|</span>
+      <a href="mailto:alex.rao@example.com">alex.rao@example.com</a> <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/alex-rao-example">linkedin.com/in/alex-rao-example</a> <span class="sep">|</span>
+      <a href="https://github.com/alex-rao-example">github.com/alex-rao-example</a>
+    </p>
+  </header>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Software Engineer II</h3>
+        <span class="dates">Jul 2023 – Present</span>
+      </div>
+      <p class="org">Fernhill Payments, Bengaluru</p>
+      <ul class="bullets">
+        <li>Cut p95 latency of the payment-status API from 820 ms to 240 ms by adding a Redis read-through cache and batching calls to the bank gateway.</li>
+        <li>Reduced failed settlement retries by about 60% by redesigning the retry flow around idempotency keys and a Kafka dead-letter topic, which removed a weekly manual reconciliation task.</li>
+        <li>Led the upgrade of 14 services from Java 11 to Java 21 and Spring Boot 3 with no customer-facing incidents; wrote the runbook two other teams reused.</li>
+        <li>Mentored two new engineers through onboarding; both shipped production changes in their second week.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Software Engineer</h3>
+        <span class="dates">Aug 2021 – Jun 2023</span>
+      </div>
+      <p class="org">Lantern Logistics, Pune</p>
+      <ul class="bullets">
+        <li>Made shipment tracking updates visible within a minute instead of the next morning by replacing a nightly batch job with a Kafka event pipeline handling about 2 million events a day.</li>
+        <li>Lowered the reporting service's monthly database cost by about 30% by moving heavy queries to a read replica and adding indexes found through EXPLAIN ANALYZE.</li>
+        <li>Raised test coverage of the order service from 45% to 80% with JUnit 5 and Testcontainers, and made the suite a required check in CI.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>queue-lag-watch</h3>
+        <span class="dates">2024</span>
+      </div>
+      <p class="org">Open source, Go | <a href="https://github.com/alex-rao-example/queue-lag-watch">github.com/alex-rao-example/queue-lag-watch</a></p>
+      <ul class="bullets">
+        <li>Command-line tool that reports Kafka consumer lag per partition and exits non-zero above a threshold, so lag can fail a CI job or a cron check.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <p><strong>Languages:</strong> Java, Go, SQL, Python</p>
+    <p><strong>Frameworks and testing:</strong> Spring Boot, Spring Data JPA, JUnit 5, Mockito, Testcontainers</p>
+    <p><strong>Data and messaging:</strong> PostgreSQL, Redis, Apache Kafka</p>
+    <p><strong>Cloud and tools:</strong> AWS (EC2, RDS, S3, SQS), Docker, Kubernetes, GitHub Actions, Grafana</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <h3>B.E. in Computer Engineering</h3>
+        <span class="dates">2017 – 2021</span>
+      </div>
+      <p class="org">Western Ghats Institute of Technology, Pune | CGPA 8.1/10</p>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
