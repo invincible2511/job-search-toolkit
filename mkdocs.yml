@@ -1,11 +1,11 @@
 site_name: Job Search Toolkit
 site_description: ATS-friendly resume template and job search checklists for Naukri, LinkedIn and product company applications.
-site_author: Ajinkya Pawar
+site_author: Ajinkya Ashokrao Pawar
 site_url: https://invincible2511.github.io/job-search-toolkit/
 repo_url: https://github.com/invincible2511/job-search-toolkit
 repo_name: invincible2511/job-search-toolkit
 edit_uri: edit/main/guides/
-copyright: Guides CC BY 4.0, template and scripts MIT. Copyright Ajinkya Pawar.
+copyright: Guides CC BY 4.0, template and scripts MIT. Copyright Ajinkya Ashokrao Pawar.
 
 docs_dir: guides
 
