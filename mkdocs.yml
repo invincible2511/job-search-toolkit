@@ -1,0 +1,70 @@
+site_name: Job Search Toolkit
+site_description: ATS-friendly resume template and job search checklists for Naukri, LinkedIn and product company applications.
+site_author: Ajinkya Pawar
+site_url: https://invincible2511.github.io/job-search-toolkit/
+repo_url: https://github.com/invincible2511/job-search-toolkit
+repo_name: invincible2511/job-search-toolkit
+edit_uri: edit/main/guides/
+copyright: Guides CC BY 4.0, template and scripts MIT. Copyright Ajinkya Pawar.
+
+docs_dir: guides
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+
+plugins:
+  - search
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences
+  - attr_list
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Resume:
+      - Resume template: resume-template.md
+      - Writing impact bullets: impact-bullets.md
+      - ATS myths vs facts: ats-myths-and-facts.md
+  - Profiles:
+      - Naukri: naukri-profile-checklist.md
+      - LinkedIn: linkedin-profile-checklist.md
+      - GitHub: github-profile.md
+  - Applying:
+      - Product vs services companies: product-vs-services-companies.md
+  - Printable checklist: printable-checklist.md
